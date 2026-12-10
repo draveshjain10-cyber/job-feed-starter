@@ -1,0 +1,7 @@
+[
+  "tests/test_api.py::test_jobs_endpoint_filters_and_sorts",
+  "tests/test_api.py::test_search_defaults_and_fresher_flag",
+  "tests/test_feed.py::test_city_aliases_ignore_case",
+  "tests/test_feed.py::test_dedupe_ignores_case_and_tracking_params",
+  "tests/test_feed.py::test_min_years_takes_the_lowest_number"
+]
